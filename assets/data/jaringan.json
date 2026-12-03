@@ -1,0 +1,137 @@
+{
+  "subjectId": "jaringan",
+  "subjectName": "Jaringan Komputer",
+  "category": "Teknologi",
+  "questions": [
+    {
+      "id": "n01",
+      "question": "Kepanjangan dari IP pada istilah alamat IP adalah ...",
+      "options": [
+        "Internet Protocol",
+        "Internal Process",
+        "Integrated Port",
+        "Information Packet"
+      ],
+      "correctIndex": 0,
+      "explanation": "IP adalah singkatan dari Internet Protocol.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "n02",
+      "question": "Port default untuk protokol HTTPS adalah ...",
+      "options": [
+        "80",
+        "21",
+        "443",
+        "25"
+      ],
+      "correctIndex": 2,
+      "explanation": "HTTPS menggunakan port 443, sedangkan HTTP biasa memakai port 80.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "n03",
+      "question": "Protokol yang menerjemahkan nama domain menjadi alamat IP adalah ...",
+      "options": [
+        "DHCP",
+        "DNS",
+        "FTP",
+        "SNMP"
+      ],
+      "correctIndex": 1,
+      "explanation": "DNS (Domain Name System) memetakan nama domain ke alamat IP.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "n04",
+      "question": "Pada model OSI, lapisan Network berada pada layer ke-...",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Urutan OSI: Physical(1), Data Link(2), Network(3), Transport(4), dst.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "n05",
+      "question": "Alamat IPv4 memiliki panjang ... bit.",
+      "options": [
+        "32",
+        "64",
+        "128",
+        "16"
+      ],
+      "correctIndex": 0,
+      "explanation": "IPv4 berukuran 32 bit, sedangkan IPv6 berukuran 128 bit.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "n06",
+      "question": "Perangkat yang menghubungkan dua jaringan berbeda dan menentukan jalur paket adalah ...",
+      "options": [
+        "Hub",
+        "Switch",
+        "Router",
+        "Repeater"
+      ],
+      "correctIndex": 2,
+      "explanation": "Router meneruskan paket antar jaringan berdasarkan alamat IP tujuan.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "n07",
+      "question": "Protokol yang digunakan untuk mengirim email adalah ...",
+      "options": [
+        "POP3",
+        "IMAP",
+        "HTTP",
+        "SMTP"
+      ],
+      "correctIndex": 3,
+      "explanation": "SMTP (Simple Mail Transfer Protocol) mengirim email; POP3 dan IMAP untuk menerima.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "n08",
+      "question": "Topologi jaringan yang menghubungkan semua perangkat ke satu titik pusat adalah topologi ...",
+      "options": [
+        "Bus",
+        "Star",
+        "Ring",
+        "Mesh"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pada topologi star, seluruh node terhubung ke switch atau hub pusat.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "n09",
+      "question": "Port default untuk protokol HTTP adalah ...",
+      "options": [
+        "80",
+        "443",
+        "22",
+        "53"
+      ],
+      "correctIndex": 0,
+      "explanation": "HTTP memakai port 80; port 22 untuk SSH dan 53 untuk DNS.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "n10",
+      "question": "Protokol transport yang bersifat connection-oriented dan andal adalah ...",
+      "options": [
+        "UDP",
+        "ICMP",
+        "TCP",
+        "ARP"
+      ],
+      "correctIndex": 2,
+      "explanation": "TCP membangun koneksi dan menjamin data terkirim secara berurutan.",
+      "difficulty": "Sulit"
+    }
+  ]
+}

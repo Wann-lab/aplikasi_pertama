@@ -1,0 +1,109 @@
+{
+  "subjects": [
+    {
+      "id": "pemrograman",
+      "name": "Dasar Pemrograman",
+      "category": "Teknologi",
+      "file": "pemrograman.json",
+      "questionCount": 10
+    },
+    {
+      "id": "jaringan",
+      "name": "Jaringan Komputer",
+      "category": "Teknologi",
+      "file": "jaringan.json",
+      "questionCount": 10
+    },
+    {
+      "id": "matematika",
+      "name": "Matematika Dasar",
+      "category": "Numerasi",
+      "file": "matematika.json",
+      "questionCount": 10
+    },
+    {
+      "id": "sains",
+      "name": "Sains Umum",
+      "category": "Sains",
+      "file": "sains.json",
+      "questionCount": 10
+    },
+    {
+      "id": "bahasa_umum",
+      "name": "Bahasa & Pengetahuan Umum",
+      "category": "Literasi & Umum",
+      "file": "bahasa_umum.json",
+      "questionCount": 10
+    },
+    {
+      "id": "fisika",
+      "name": "Fisika Dasar",
+      "category": "Sains",
+      "file": "fisika.json",
+      "questionCount": 10
+    },
+    {
+      "id": "biologi",
+      "name": "Biologi Dasar",
+      "category": "Sains",
+      "file": "biologi.json",
+      "questionCount": 10
+    },
+    {
+      "id": "kimia",
+      "name": "Kimia Dasar",
+      "category": "Sains",
+      "file": "kimia.json",
+      "questionCount": 10
+    },
+    {
+      "id": "bahasa_indonesia",
+      "name": "Bahasa Indonesia",
+      "category": "Literasi & Umum",
+      "file": "bahasa_indonesia.json",
+      "questionCount": 10
+    },
+    {
+      "id": "bahasa_inggris",
+      "name": "Bahasa Inggris",
+      "category": "Literasi & Umum",
+      "file": "bahasa_inggris.json",
+      "questionCount": 10
+    },
+    {
+      "id": "sejarah",
+      "name": "Sejarah Indonesia",
+      "category": "Literasi & Umum",
+      "file": "sejarah.json",
+      "questionCount": 10
+    },
+    {
+      "id": "geografi",
+      "name": "Geografi",
+      "category": "Sosial",
+      "file": "geografi.json",
+      "questionCount": 10
+    },
+    {
+      "id": "ekonomi",
+      "name": "Ekonomi Dasar",
+      "category": "Sosial",
+      "file": "ekonomi.json",
+      "questionCount": 10
+    },
+    {
+      "id": "ppkn",
+      "name": "PPKn",
+      "category": "Sosial",
+      "file": "ppkn.json",
+      "questionCount": 10
+    },
+    {
+      "id": "sosiologi",
+      "name": "Sosiologi",
+      "category": "Sosial",
+      "file": "sosiologi.json",
+      "questionCount": 10
+    }
+  ]
+}

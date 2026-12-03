@@ -1,0 +1,275 @@
+[
+  {
+    "kode_mk": "SBT-LIT-101",
+    "nama_mk": "Literasi Komputasi & Keamanan Digital Keluarga",
+    "semester": 1,
+    "rumpun_ilmu": "Literasi & Umum",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-ALG-101",
+    "nama_mk": "Algoritma Pemrograman",
+    "semester": 1,
+    "rumpun_ilmu": "Pemrograman & Algoritma",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-ALG-102",
+    "nama_mk": "Fundamental Programming",
+    "semester": 1,
+    "rumpun_ilmu": "Pemrograman & Algoritma",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-MTK-101",
+    "nama_mk": "Kalkulus",
+    "semester": 1,
+    "rumpun_ilmu": "Matematika & Komputasi",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-MTK-102",
+    "nama_mk": "Statistik",
+    "semester": 1,
+    "rumpun_ilmu": "Matematika & Komputasi",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-MTK-103",
+    "nama_mk": "Aljabar Linear",
+    "semester": 1,
+    "rumpun_ilmu": "Matematika & Komputasi",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-SYS-101",
+    "nama_mk": "Sistem Digital",
+    "semester": 1,
+    "rumpun_ilmu": "Sistem & Jaringan",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-ALG-201",
+    "nama_mk": "Struktur Data",
+    "semester": 2,
+    "rumpun_ilmu": "Pemrograman & Algoritma",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-SYS-201",
+    "nama_mk": "Organisasi dan Arsitektur Komputer",
+    "semester": 2,
+    "rumpun_ilmu": "Sistem & Jaringan",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-RPL-201",
+    "nama_mk": "Sistem Basis Data",
+    "semester": 2,
+    "rumpun_ilmu": "Rekayasa Perangkat Lunak",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-MTK-201",
+    "nama_mk": "Logika Matematika",
+    "semester": 2,
+    "rumpun_ilmu": "Matematika & Komputasi",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-RPL-202",
+    "nama_mk": "Pemrograman Web",
+    "semester": 2,
+    "rumpun_ilmu": "Rekayasa Perangkat Lunak",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-MTK-202",
+    "nama_mk": "Matematika Diskrit",
+    "semester": 2,
+    "rumpun_ilmu": "Matematika & Komputasi",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-ALG-301",
+    "nama_mk": "Pemrograman Berorientasi Objek",
+    "semester": 3,
+    "rumpun_ilmu": "Pemrograman & Algoritma",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-SYS-301",
+    "nama_mk": "Jaringan Komputer",
+    "semester": 3,
+    "rumpun_ilmu": "Sistem & Jaringan",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-SYS-302",
+    "nama_mk": "Sistem Operasi",
+    "semester": 3,
+    "rumpun_ilmu": "Sistem & Jaringan",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-ALG-302",
+    "nama_mk": "Kompleksitas Algoritma",
+    "semester": 3,
+    "rumpun_ilmu": "Pemrograman & Algoritma",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-DSA-301",
+    "nama_mk": "Artificial Intelligence",
+    "semester": 3,
+    "rumpun_ilmu": "Data Science & AI",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-RPL-401",
+    "nama_mk": "Rekayasa Perangkat Lunak",
+    "semester": 4,
+    "rumpun_ilmu": "Rekayasa Perangkat Lunak",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-DSA-401",
+    "nama_mk": "Pengolahan Citra Digital",
+    "semester": 4,
+    "rumpun_ilmu": "Data Science & AI",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-RPL-402",
+    "nama_mk": "Interaksi Manusia dan Komputer",
+    "semester": 4,
+    "rumpun_ilmu": "Rekayasa Perangkat Lunak",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-ALG-401",
+    "nama_mk": "Perancangan dan Analisis Algoritma",
+    "semester": 4,
+    "rumpun_ilmu": "Pemrograman & Algoritma",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-DSA-402",
+    "nama_mk": "Data Science",
+    "semester": 4,
+    "rumpun_ilmu": "Data Science & AI",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-SYS-401",
+    "nama_mk": "Komputasi Paralel dan Terdistribusi",
+    "semester": 4,
+    "rumpun_ilmu": "Sistem & Jaringan",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-SYS-402",
+    "nama_mk": "Administrasi Sistem Jaringan",
+    "semester": 4,
+    "rumpun_ilmu": "Sistem & Jaringan",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-LIT-501",
+    "nama_mk": "Etika Profesi",
+    "semester": 5,
+    "rumpun_ilmu": "Literasi & Umum",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-RPL-501",
+    "nama_mk": "Manajemen Proyek Teknologi Informasi",
+    "semester": 5,
+    "rumpun_ilmu": "Rekayasa Perangkat Lunak",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-RPL-502",
+    "nama_mk": "Analisis dan Desain Perangkat Lunak",
+    "semester": 5,
+    "rumpun_ilmu": "Rekayasa Perangkat Lunak",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-RPL-503",
+    "nama_mk": "Pemrograman Berbasis Platform",
+    "semester": 5,
+    "rumpun_ilmu": "Rekayasa Perangkat Lunak",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-DSA-501",
+    "nama_mk": "Data Mining",
+    "semester": 5,
+    "rumpun_ilmu": "Data Science & AI",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-SEC-501",
+    "nama_mk": "Kriptografi",
+    "semester": 5,
+    "rumpun_ilmu": "Keamanan Siber",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-MTK-501",
+    "nama_mk": "Teori Bahasa dan Automata",
+    "semester": 5,
+    "rumpun_ilmu": "Matematika & Komputasi",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-SYS-501",
+    "nama_mk": "Cloud Computing",
+    "semester": 5,
+    "rumpun_ilmu": "Sistem & Jaringan",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-SEC-601",
+    "nama_mk": "Keamanan Data dan Informasi",
+    "semester": 6,
+    "rumpun_ilmu": "Keamanan Siber",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-DSA-601",
+    "nama_mk": "Machine Learning",
+    "semester": 6,
+    "rumpun_ilmu": "Data Science & AI",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-RPL-601",
+    "nama_mk": "UI / UX Designer",
+    "semester": 6,
+    "rumpun_ilmu": "Rekayasa Perangkat Lunak",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-SYS-601",
+    "nama_mk": "Internet of Things",
+    "semester": 6,
+    "rumpun_ilmu": "Sistem & Jaringan",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-LIT-601",
+    "nama_mk": "Metodologi Penelitian",
+    "semester": 6,
+    "rumpun_ilmu": "Literasi & Umum",
+    "jumlah_soal": 10
+  },
+  {
+    "kode_mk": "SBT-RPL-602",
+    "nama_mk": "Capstone Project",
+    "semester": 6,
+    "rumpun_ilmu": "Rekayasa Perangkat Lunak",
+    "jumlah_soal": 10
+  }
+]

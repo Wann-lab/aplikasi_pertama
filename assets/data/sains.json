@@ -1,0 +1,137 @@
+{
+  "subjectId": "sains",
+  "subjectName": "Sains Umum",
+  "category": "Sains",
+  "questions": [
+    {
+      "id": "s01",
+      "question": "Rumus kimia dari air adalah ...",
+      "options": [
+        "CO₂",
+        "H₂O",
+        "O₂",
+        "NaCl"
+      ],
+      "correctIndex": 1,
+      "explanation": "Satu molekul air terdiri dari 2 atom hidrogen dan 1 atom oksigen.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "s02",
+      "question": "Planet yang paling dekat dengan Matahari adalah ...",
+      "options": [
+        "Venus",
+        "Bumi",
+        "Mars",
+        "Merkurius"
+      ],
+      "correctIndex": 3,
+      "explanation": "Merkurius adalah planet pertama dari Matahari.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "s03",
+      "question": "Gas yang paling banyak terkandung di atmosfer Bumi adalah ...",
+      "options": [
+        "Oksigen",
+        "Karbon dioksida",
+        "Nitrogen",
+        "Argon"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nitrogen menyusun sekitar 78% atmosfer, sedangkan oksigen sekitar 21%.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "s04",
+      "question": "Satuan gaya dalam Sistem Internasional (SI) adalah ...",
+      "options": [
+        "Joule",
+        "Newton",
+        "Watt",
+        "Pascal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Satuan gaya adalah Newton (N); Joule untuk energi, Watt untuk daya.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "s05",
+      "question": "Proses tumbuhan hijau membuat makanan dengan bantuan cahaya matahari disebut ...",
+      "options": [
+        "Respirasi",
+        "Fermentasi",
+        "Fotosintesis",
+        "Transpirasi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fotosintesis mengubah CO₂ dan air menjadi glukosa dan oksigen.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "s06",
+      "question": "Organ tubuh manusia yang memompa darah ke seluruh tubuh adalah ...",
+      "options": [
+        "Paru-paru",
+        "Hati",
+        "Ginjal",
+        "Jantung"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jantung adalah pompa otot yang mengalirkan darah melalui pembuluh darah.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "s07",
+      "question": "Kecepatan cahaya di ruang hampa kira-kira ...",
+      "options": [
+        "300.000 km/detik",
+        "150.000 km/detik",
+        "30.000 km/detik",
+        "3.000.000 km/detik"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kecepatan cahaya sekitar 299.792 km/detik, dibulatkan menjadi 300.000 km/detik.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "s08",
+      "question": "Simbol unsur kimia untuk emas adalah ...",
+      "options": [
+        "Ag",
+        "Au",
+        "Fe",
+        "Gd"
+      ],
+      "correctIndex": 1,
+      "explanation": "Au berasal dari bahasa Latin \"aurum\"; Ag adalah perak.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "s09",
+      "question": "Planet yang dijuluki Planet Merah adalah ...",
+      "options": [
+        "Jupiter",
+        "Saturnus",
+        "Mars",
+        "Venus"
+      ],
+      "correctIndex": 2,
+      "explanation": "Permukaan Mars kaya besi oksida (karat) sehingga tampak kemerahan.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "s10",
+      "question": "Hukum Newton I juga dikenal sebagai hukum ...",
+      "options": [
+        "Aksi-reaksi",
+        "Gravitasi",
+        "Percepatan",
+        "Kelembaman (inersia)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Benda cenderung mempertahankan keadaan diam atau geraknya jika tidak ada gaya luar.",
+      "difficulty": "Sulit"
+    }
+  ]
+}

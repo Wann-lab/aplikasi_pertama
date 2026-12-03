@@ -1,0 +1,107 @@
+{
+  "module": {
+    "id": "mod_kewirausahaan_01",
+    "title": "Studi Kasus Kewirausahaan: Sanjai Kota Sejuk (SIN)",
+    "category": "Kewirausahaan",
+    "summary": "Analisis berpikir kritis mengenai penciptaan nilai tambah, manajemen risiko rantai pasok, diferensiasi produk menghindari price war, dan integritas etika bisnis.",
+    "durationMinutes": 10,
+    "sections": [
+      {
+        "heading": "1. Penciptaan Nilai Tambah & Kesiapan Usaha",
+        "body": "Kewirausahaan tidak hanya soal keberanian membuka usaha, tetapi menciptakan nilai tambah (value creation). Pada kasus Sanjai Kota Sejuk (SIN), Kurniawan menghadirkan varian rasa modern (salted egg, matcha, spicy Korean BBQ), kemasan ziplock ramah lingkungan, serta kemitraan petani lokal. Namun, ketergantungan pada satu pemasok tunggal tanpa persediaan pengaman (safety stock) membuat usaha rentan saat krisis."
+      },
+      {
+        "heading": "2. Menghindari Perang Harga (Price War) dengan Diferensiasi",
+        "body": "Ketika kompetitor besar meniru produk dan membanting harga 30% lebih murah, usaha kecil tidak boleh ikut perang harga karena margin keuntungan akan habis. Solusinya adalah memperkuat diferensiasi kualitas rasa, kemasan ramah lingkungan, cerita produk lokal, paket ukuran ekonomis tanpa menurunkan mutu, serta memperluas kanal penjualan digital dan program loyalitas."
+      },
+      {
+        "heading": "3. Pengambilan Keputusan Adaptif pada Krisis Rantai Pasok",
+        "body": "Saat petani mitra mengalami serangan hama dan menawarkan pencampuran singkong premium dengan kualitas rendah, wirausahawan yang berintegritas wajib menolak pencampuran tidak transparan. Langkah problem solver yang adaptif meliputi diversifikasi ke 2-3 pemasok alternatif, inspeksi mutu bahan baku, menghitung ulang HPP dan margin, serta memprioritaskan varian produk terlaris."
+      },
+      {
+        "heading": "4. Integritas & Penolakan Black Campaign",
+        "body": "Usulan tim media sosial untuk melakukan black campaign secara anonim harus ditolak secara profesional tanpa mematikan semangat tim. Reputasi dan kepercayaan konsumen jauh lebih berharga dibanding perhatian sesaat. Kreativitas tim diarahkan menjadi kampanye positif yang menonjolkan keunggulan kualitas produk."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "kwu_q01",
+      "category": "Kewirausahaan",
+      "question": "Apa kelemahan utama persiapan usaha Sanjai Kota Sejuk (SIN) sebelum memasuki krisis pada bulan kedelapan?",
+      "options": [
+        "Tidak memiliki inovasi rasa dan kemasan modern",
+        "Belum memiliki sistem manajemen risiko dan diversifikasi pemasok cadangan",
+        "Tidak memanfaatkan pemasaran digital sama sekali",
+        "Tidak melakukan riset pasar sebelum memulai usaha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kurniawan sudah melakukan riset pasar dan inovasi produk, tetapi bergantung pada satu petani mitra tanpa pemasok cadangan maupun persediaan pengaman."
+    },
+    {
+      "id": "kwu_q02",
+      "category": "Kewirausahaan",
+      "question": "Prinsip kewirausahaan apa yang paling tepat diterapkan agar SIN tidak terjebak perang harga (price war) melawan pabrik besar?",
+      "options": [
+        "Menurunkan harga jual 40% di bawah harga kompetitor",
+        "Mengurangi kualitas bahan baku agar biaya produksi turun",
+        "Mempertahankan penciptaan nilai tambah dan diferensiasi produk",
+        "Menutup seluruh penjualan di pusat oleh-oleh"
+      ],
+      "correctIndex": 2,
+      "explanation": "Usaha skala kecil akan kehabisan margin jika ikut perang harga melawan pabrik besar; diferensiasi kualitas, cerita merek, dan layanan adalah kunci bertahan."
+    },
+    {
+      "id": "kwu_q03",
+      "category": "Kewirausahaan",
+      "question": "Mengapa tawaran petani mitra untuk mencampur singkong premium dengan singkong kualitas rendah secara diam-diam harus ditolak?",
+      "options": [
+        "Karena melanggar integritas, kejujuran kepada konsumen, dan merusak kepercayaan merek",
+        "Karena singkong kualitas rendah lebih mahal dari tengkulak",
+        "Karena kemasan ziplock tidak bisa menampung singkong campuran",
+        "Karena tim media sosial melarang penggunaan singkong lokal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Menjual produk campuran kualitas rendah dengan klaim premium merugikan konsumen dan menghancurkan reputasi merek dalam jangka panjang."
+    },
+    {
+      "id": "kwu_q04",
+      "category": "Kewirausahaan",
+      "question": "Langkah problem solver yang paling adaptif saat pasokan bahan baku utama terganggu hama adalah...",
+      "options": [
+        "Menghentikan seluruh operasional usaha sampai musim panen berikutnya",
+        "Mencari 2-3 pemasok alternatif, mengevaluasi margin, dan memprioritaskan varian terlaris",
+        "Menerima bahan baku rusak tanpa pemeriksaan kualitas",
+        "Menyerang reputasi kompetitor di media sosial"
+      ],
+      "correctIndex": 1,
+      "explanation": "Keberanian mengambil risiko terukur diwujudkan dengan diversifikasi pemasok, efisiensi produksi tanpa menurunkan mutu, dan fokus pada produk paling menguntungkan."
+    },
+    {
+      "id": "kwu_q05",
+      "category": "Kewirausahaan",
+      "question": "Bagaimana cara pemimpin usaha menolak usulan black campaign dari tim internal tanpa menjatuhkan motivasi mereka?",
+      "options": [
+        "Memecat anggota tim media sosial yang mengusulkan ide tersebut",
+        "Menyetujui black campaign secara diam-diam tanpa nama merek",
+        "Mengapresiasi inisiatif tim terlebih dahulu lalu mengarahkannya menjadi kampanye positif berbasis keunggulan produk",
+        "Mengabaikan seluruh masukan tim internal"
+      ],
+      "correctIndex": 2,
+      "explanation": "Penolakan profesional menghargai semangat tim sambil menegaskan batas etika bisnis dan mengalihkan kreativitas ke promosi positif."
+    },
+    {
+      "id": "kwu_q06",
+      "category": "Kewirausahaan",
+      "question": "Strategi apa yang dapat dilakukan SIN untuk menjangkau konsumen yang sensitif terhadap harga tanpa menurunkan standar kualitas produk?",
+      "options": [
+        "Mengganti bahan baku dengan kualitas rendah",
+        "Membuat paket atau ukuran kemasan ekonomis dengan standar mutu yang sama",
+        "Menghapus label komposisi pada kemasan",
+        "Menjual produk kedaluwarsa dengan diskon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ukuran kemasan ekonomis menjaga keterjangkauan harga bagi konsumen tanpa mengorbankan standar kualitas rasa dan bahan baku."
+    }
+  ]
+}

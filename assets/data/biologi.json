@@ -1,0 +1,137 @@
+{
+  "subjectId": "biologi",
+  "subjectName": "Biologi Dasar",
+  "category": "Sains",
+  "questions": [
+    {
+      "id": "bio01",
+      "question": "Unit terkecil penyusun makhluk hidup disebut ...",
+      "options": [
+        "Sel",
+        "Jaringan",
+        "Organ",
+        "Organisme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sel adalah unit struktural dan fungsional terkecil makhluk hidup.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "bio02",
+      "question": "Organel tempat berlangsungnya respirasi seluler adalah ...",
+      "options": [
+        "Nukleus",
+        "Mitokondria",
+        "Ribosom",
+        "Lisosom"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mitokondria menghasilkan energi (ATP) melalui respirasi seluler.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "bio03",
+      "question": "Bagian sel yang mengendalikan seluruh aktivitas sel adalah ...",
+      "options": [
+        "Membran sel",
+        "Sitoplasma",
+        "Nukleus",
+        "Vakuola"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nukleus menyimpan DNA dan mengatur aktivitas sel.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "bio04",
+      "question": "Pembelahan sel yang menghasilkan dua sel anak identik disebut ...",
+      "options": [
+        "Meiosis",
+        "Mitosis",
+        "Fertilisasi",
+        "Sporulasi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mitosis menghasilkan dua sel anakan yang identik.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "bio05",
+      "question": "Sistem organ yang mengedarkan darah dan zat makanan ke seluruh tubuh adalah ...",
+      "options": [
+        "Pencernaan",
+        "Pernapasan",
+        "Peredaran darah",
+        "Ekskresi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jantung dan pembuluh darah mengedarkan darah ke seluruh tubuh.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "bio06",
+      "question": "Hewan yang termasuk mamalia dan menyusui anaknya adalah ...",
+      "options": [
+        "Ikan hiu",
+        "Kucing",
+        "Katak",
+        "Ular"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kucing termasuk mamalia karena menyusui anaknya dan berambut.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "bio07",
+      "question": "Rantai makanan selalu dimulai dari ...",
+      "options": [
+        "Konsumen",
+        "Produsen",
+        "Pengurai",
+        "Predator"
+      ],
+      "correctIndex": 1,
+      "explanation": "Produsen (tumbuhan) membuat makanan sendiri dan menjadi awal rantai makanan.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "bio08",
+      "question": "Organisme yang menguraikan sisa makhluk hidup disebut ...",
+      "options": [
+        "Produsen",
+        "Konsumen",
+        "Dekomposer",
+        "Herbivora"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dekomposer, seperti bakteri dan jamur, menguraikan bahan organik.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "bio09",
+      "question": "Gregor Mendel melakukan persilangan pada tanaman ...",
+      "options": [
+        "Kacang polong",
+        "Jagung",
+        "Padi",
+        "Mawar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mendel mempelajari pewarisan sifat pada tanaman kacang polong.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "bio10",
+      "question": "Tempat terjadinya pertukaran O₂ dan CO₂ pada manusia adalah ...",
+      "options": [
+        "Alveolus",
+        "Bronkus",
+        "Trakea",
+        "Laring"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alveolus di paru-paru adalah tempat pertukaran gas.",
+      "difficulty": "Sulit"
+    }
+  ]
+}

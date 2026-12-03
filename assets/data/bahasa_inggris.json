@@ -1,0 +1,137 @@
+{
+  "subjectId": "bahasa_inggris",
+  "subjectName": "Bahasa Inggris",
+  "category": "Literasi & Umum",
+  "questions": [
+    {
+      "id": "eng01",
+      "question": "Bahasa Inggris dari 'buku' adalah ...",
+      "options": [
+        "Book",
+        "Pen",
+        "Desk",
+        "Bag"
+      ],
+      "correctIndex": 0,
+      "explanation": "Buku dalam bahasa Inggris adalah book.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "eng02",
+      "question": "Lawan kata 'hot' dalam bahasa Inggris adalah ...",
+      "options": [
+        "Warm",
+        "Cold",
+        "Dry",
+        "Wet"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cold berarti dingin.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "eng03",
+      "question": "Bentuk jamak dari 'child' adalah ...",
+      "options": [
+        "Childs",
+        "Children",
+        "Childes",
+        "Childrens"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bentuk jamak yang tidak beraturan dari child adalah children.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "eng04",
+      "question": "She ___ to school every day.",
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "gone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subjek she memakai verb dengan akhiran -s atau -es pada simple present.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "eng05",
+      "question": "I ___ reading a book now.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "Present continuous memakai am untuk subjek I.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "eng06",
+      "question": "Kata tanya untuk menanyakan tempat adalah ...",
+      "options": [
+        "What",
+        "When",
+        "Where",
+        "Who"
+      ],
+      "correctIndex": 2,
+      "explanation": "Where berarti di mana.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "eng07",
+      "question": "They ___ playing football yesterday.",
+      "options": [
+        "are",
+        "were",
+        "was",
+        "is"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yesterday menunjukkan waktu lampau; they memakai were.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "eng08",
+      "question": "Kalimat pasif dari 'She writes a letter.' adalah ...",
+      "options": [
+        "A letter is written by her.",
+        "A letter was written by her.",
+        "A letter writes by her.",
+        "She is written a letter."
+      ],
+      "correctIndex": 0,
+      "explanation": "Simple present pasif memakai is/are dengan V3.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "eng09",
+      "question": "Synonym of 'big' is ...",
+      "options": [
+        "Small",
+        "Large",
+        "Tiny",
+        "Short"
+      ],
+      "correctIndex": 1,
+      "explanation": "Large memiliki arti yang sama dengan big.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "eng10",
+      "question": "If it rains, we ___ at home.",
+      "options": [
+        "stay",
+        "stayed",
+        "will stay",
+        "staying"
+      ],
+      "correctIndex": 2,
+      "explanation": "First conditional memakai if + present, lalu will + verb.",
+      "difficulty": "Sulit"
+    }
+  ]
+}

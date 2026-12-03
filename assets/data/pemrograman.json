@@ -1,0 +1,137 @@
+{
+  "subjectId": "pemrograman",
+  "subjectName": "Dasar Pemrograman",
+  "category": "Teknologi",
+  "questions": [
+    {
+      "id": "p01",
+      "question": "Bahasa pemrograman apakah yang digunakan oleh framework Flutter?",
+      "options": [
+        "Kotlin",
+        "Dart",
+        "Swift",
+        "JavaScript"
+      ],
+      "correctIndex": 1,
+      "explanation": "Flutter dibangun menggunakan Dart, bahasa yang dikembangkan oleh Google.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "p02",
+      "question": "Struktur data yang menyimpan pasangan key dan value pada Dart adalah ...",
+      "options": [
+        "List",
+        "Set",
+        "Map",
+        "Queue"
+      ],
+      "correctIndex": 2,
+      "explanation": "Map menyimpan data dalam bentuk pasangan key-value.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "p03",
+      "question": "Kata kunci untuk membuat konstanta pada waktu kompilasi di Dart adalah ...",
+      "options": [
+        "final",
+        "static",
+        "const",
+        "var"
+      ],
+      "correctIndex": 2,
+      "explanation": "const menghasilkan nilai konstan yang sudah diketahui saat kompilasi.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "p04",
+      "question": "Perulangan yang memeriksa kondisi sebelum menjalankan blok kode adalah ...",
+      "options": [
+        "while",
+        "do-while",
+        "switch",
+        "try-catch"
+      ],
+      "correctIndex": 0,
+      "explanation": "while mengevaluasi kondisi di awal, sedangkan do-while di akhir iterasi.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "p05",
+      "question": "Kompleksitas waktu algoritma pencarian biner (binary search) adalah ...",
+      "options": [
+        "O(log n)",
+        "O(n)",
+        "O(n²)",
+        "O(1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Setiap langkah membuang separuh data, sehingga kompleksitasnya O(log n).",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "p06",
+      "question": "Kemampuan sebuah kelas untuk memakai properti kelas lain disebut ...",
+      "options": [
+        "Enkapsulasi",
+        "Polimorfisme",
+        "Pewarisan (inheritance)",
+        "Overloading"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pewarisan memungkinkan kelas turunan memakai ulang anggota kelas induk.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "p07",
+      "question": "Tipe data yang tepat untuk menyimpan bilangan desimal di Dart adalah ...",
+      "options": [
+        "int",
+        "double",
+        "bool",
+        "String"
+      ],
+      "correctIndex": 1,
+      "explanation": "double dipakai untuk bilangan pecahan, contohnya 3.14.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "p08",
+      "question": "Struktur data dengan prinsip LIFO (Last In First Out) adalah ...",
+      "options": [
+        "Queue",
+        "Array",
+        "Stack",
+        "Graph"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pada Stack, elemen yang terakhir masuk akan keluar lebih dahulu.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "p09",
+      "question": "Kata kunci untuk fungsi yang tidak mengembalikan nilai di Dart adalah ...",
+      "options": [
+        "null",
+        "empty",
+        "none",
+        "void"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tipe kembalian void menandakan fungsi tidak mengembalikan nilai apa pun.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "p10",
+      "question": "Widget Flutter yang dipakai untuk tampilan yang state-nya dapat berubah adalah ...",
+      "options": [
+        "StatelessWidget",
+        "ChangeNotifier",
+        "StatefulWidget",
+        "InheritedModel"
+      ],
+      "correctIndex": 2,
+      "explanation": "StatefulWidget memiliki State yang dapat berubah dan memicu rebuild tampilan.",
+      "difficulty": "Sulit"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subjectId": "bahasa_umum",
+  "subjectName": "Bahasa & Pengetahuan Umum",
+  "category": "Literasi & Umum",
+  "questions": [
+    {
+      "id": "b01",
+      "question": "Gagasan utama dalam sebuah paragraf adalah ...",
+      "options": [
+        "Kalimat penutup saja",
+        "Inti pembahasan paragraf",
+        "Daftar pustaka",
+        "Contoh tambahan yang tidak terkait"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gagasan utama menyatakan inti pembahasan yang dikembangkan dalam paragraf.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "b02",
+      "question": "Kata yang memiliki makna mirip dengan kata lain disebut ...",
+      "options": [
+        "Antonim",
+        "Homonim",
+        "Sinonim",
+        "Akronim"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sinonim adalah kata yang mempunyai makna sama atau hampir sama.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "b03",
+      "question": "Kalimat yang efektif sebaiknya ...",
+      "options": [
+        "Bertele-tele",
+        "Mengandung pengulangan yang tidak perlu",
+        "Tidak memiliki subjek",
+        "Jelas, hemat, dan sesuai kaidah"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kalimat efektif menyampaikan pesan dengan jelas, hemat, dan mengikuti kaidah bahasa.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "b04",
+      "question": "Antonim dari kata “optimis” adalah ...",
+      "options": [
+        "Pesimis",
+        "Realistis",
+        "Aktif",
+        "Kreatif"
+      ],
+      "correctIndex": 0,
+      "explanation": "Optimis berarti memiliki harapan baik, sedangkan pesimis cenderung mengharapkan hasil buruk.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "b05",
+      "question": "Tanda baca yang lazim digunakan pada akhir kalimat tanya adalah ...",
+      "options": [
+        "Titik (.)",
+        "Koma (,)",
+        "Tanda tanya (?)",
+        "Titik dua (:)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kalimat tanya langsung diakhiri dengan tanda tanya.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "b06",
+      "question": "Proklamasi kemerdekaan Indonesia dibacakan pada tanggal ...",
+      "options": [
+        "1 Juni 1945",
+        "17 Agustus 1945",
+        "10 November 1945",
+        "20 Mei 1908"
+      ],
+      "correctIndex": 1,
+      "explanation": "Proklamasi kemerdekaan Republik Indonesia dibacakan pada 17 Agustus 1945.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "b07",
+      "question": "Semboyan negara Indonesia adalah ...",
+      "options": [
+        "Tut Wuri Handayani",
+        "Ing Ngarsa Sung Tuladha",
+        "Jalesveva Jayamahe",
+        "Bhinneka Tunggal Ika"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "b08",
+      "question": "Proses memeriksa data, metode, dan bukti agar klaim ilmiah dapat dipertanggungjawabkan disebut ...",
+      "options": [
+        "Proses verifikasi ilmiah",
+        "Iklan komersial",
+        "Komentar anonim",
+        "Judul sensasional"
+      ],
+      "correctIndex": 0,
+      "explanation": "Verifikasi ilmiah memeriksa data, metode, dan bukti agar klaim dapat dipertanggungjawabkan.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "b09",
+      "question": "Sumber informasi daring yang lebih layak dijadikan rujukan akademik adalah ...",
+      "options": [
+        "Pesan berantai tanpa sumber",
+        "Unggahan anonim",
+        "Artikel ilmiah dengan penulis dan penerbit jelas",
+        "Komentar tanpa bukti"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sumber akademik dengan identitas penulis, penerbit, metode, dan referensi lebih mudah diverifikasi.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "b10",
+      "question": "Ketika menerima berita yang meragukan, tindakan terbaik adalah ...",
+      "options": [
+        "Langsung meneruskan",
+        "Memeriksa sumber pembanding tepercaya",
+        "Mengubah judul agar menarik",
+        "Menghapus nama sumber"
+      ],
+      "correctIndex": 1,
+      "explanation": "Membandingkan dengan sumber tepercaya membantu mengurangi penyebaran informasi keliru.",
+      "difficulty": "Sulit"
+    }
+  ]
+}

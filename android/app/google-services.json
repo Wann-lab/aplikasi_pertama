@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "11349629166",
+    "project_id": "ranah-ilmu",
+    "storage_bucket": "ranah-ilmu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:11349629166:android:75173f87050ed71f2dbbff",
+        "android_client_info": {
+          "package_name": "com.example.aplikasi_pertama"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGppqiB9yL-wXYujMl_Cjzn5QIF5zMsVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:11349629166:android:49be3a6b3d84419b2dbbff",
+        "android_client_info": {
+          "package_name": "id.ac.unand.ranahilmu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGppqiB9yL-wXYujMl_Cjzn5QIF5zMsVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

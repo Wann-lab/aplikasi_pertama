@@ -1,0 +1,137 @@
+{
+  "subjectId": "geografi",
+  "subjectName": "Geografi",
+  "category": "Sosial",
+  "questions": [
+    {
+      "id": "geo01",
+      "question": "Benua terluas di dunia adalah ...",
+      "options": [
+        "Afrika",
+        "Asia",
+        "Eropa",
+        "Amerika"
+      ],
+      "correctIndex": 1,
+      "explanation": "Asia adalah benua dengan luas wilayah terbesar.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "geo02",
+      "question": "Garis khayal yang membagi Bumi menjadi belahan utara dan selatan disebut ...",
+      "options": [
+        "Meridian",
+        "Khatulistiwa",
+        "Lintang",
+        "Bujur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Khatulistiwa (ekuator) berada pada garis lintang 0°.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "geo03",
+      "question": "Gunung tertinggi di Indonesia adalah ...",
+      "options": [
+        "Semeru",
+        "Kerinci",
+        "Puncak Jaya",
+        "Rinjani"
+      ],
+      "correctIndex": 2,
+      "explanation": "Puncak Jaya di Papua adalah gunung tertinggi di Indonesia.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "geo04",
+      "question": "Lapisan atmosfer tempat terjadinya cuaca adalah ...",
+      "options": [
+        "Stratosfer",
+        "Troposfer",
+        "Mesosfer",
+        "Termosfer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cuaca terjadi di troposfer.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "geo05",
+      "question": "Samudra terluas di Bumi adalah ...",
+      "options": [
+        "Atlantik",
+        "Hindia",
+        "Pasifik",
+        "Arktik"
+      ],
+      "correctIndex": 2,
+      "explanation": "Samudra Pasifik adalah samudra terluas di Bumi.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "geo06",
+      "question": "Alat untuk menentukan arah mata angin adalah ...",
+      "options": [
+        "Kompas",
+        "Termometer",
+        "Barometer",
+        "Altimeter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kompas digunakan untuk menentukan arah.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "geo07",
+      "question": "Gerak Bumi mengelilingi Matahari disebut ...",
+      "options": [
+        "Rotasi",
+        "Revolusi",
+        "Presesi",
+        "Orbit tetap"
+      ],
+      "correctIndex": 1,
+      "explanation": "Revolusi adalah gerak Bumi mengelilingi Matahari, sedangkan rotasi adalah gerak berputar pada porosnya.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "geo08",
+      "question": "Lempeng tektonik yang bertemu di sekitar Indonesia dan memicu gempa adalah lempeng ...",
+      "options": [
+        "Pasifik",
+        "Eurasia",
+        "Indo-Australia",
+        "Amerika Utara"
+      ],
+      "correctIndex": 2,
+      "explanation": "Indonesia berada di pertemuan lempeng Indo-Australia, Eurasia, dan Pasifik.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "geo09",
+      "question": "Skala peta 1 : 100.000 berarti ...",
+      "options": [
+        "1 cm di peta = 100 km di lapangan",
+        "1 cm di peta = 1 km di lapangan",
+        "1 cm di peta = 100 m di lapangan",
+        "1 m di peta = 100 km di lapangan"
+      ],
+      "correctIndex": 1,
+      "explanation": "100.000 cm sama dengan 1 km.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "geo10",
+      "question": "Iklim tropis dicirikan oleh ...",
+      "options": [
+        "Musim dingin bersalju",
+        "Suhu dan curah hujan tinggi sepanjang tahun",
+        "Hujan salju setiap tahun",
+        "Suhu rendah sepanjang tahun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Indonesia beriklim tropis dengan suhu dan curah hujan yang tinggi.",
+      "difficulty": "Sulit"
+    }
+  ]
+}

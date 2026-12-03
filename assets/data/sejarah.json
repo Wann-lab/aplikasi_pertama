@@ -1,0 +1,137 @@
+{
+  "subjectId": "sejarah",
+  "subjectName": "Sejarah Indonesia",
+  "category": "Literasi & Umum",
+  "questions": [
+    {
+      "id": "skh01",
+      "question": "Proklamasi kemerdekaan Indonesia dibacakan pada tanggal ...",
+      "options": [
+        "17 Agustus 1945",
+        "28 Oktober 1928",
+        "20 Mei 1908",
+        "10 November 1945"
+      ],
+      "correctIndex": 0,
+      "explanation": "Proklamasi kemerdekaan dibacakan pada 17 Agustus 1945.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "skh02",
+      "question": "Sumpah Pemuda dicetuskan pada tahun ...",
+      "options": [
+        "1908",
+        "1928",
+        "1945",
+        "1966"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sumpah Pemuda dicetuskan pada 28 Oktober 1928.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "skh03",
+      "question": "Organisasi yang didirikan pada 20 Mei 1908 adalah ...",
+      "options": [
+        "Sarekat Islam",
+        "Budi Utomo",
+        "PNI",
+        "Muhammadiyah"
+      ],
+      "correctIndex": 1,
+      "explanation": "Budi Utomo didirikan pada 20 Mei 1908, yang kini diperingati sebagai Hari Kebangkitan Nasional.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "skh04",
+      "question": "Konferensi Meja Bundar (KMB) diselenggarakan di ...",
+      "options": [
+        "Jakarta",
+        "Den Haag",
+        "Bandung",
+        "Yogyakarta"
+      ],
+      "correctIndex": 1,
+      "explanation": "KMB tahun 1949 diselenggarakan di Den Haag, Belanda.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "skh05",
+      "question": "Prasasti tertua yang menjadi bukti kerajaan Hindu di Indonesia berasal dari ...",
+      "options": [
+        "Sriwijaya",
+        "Kutai",
+        "Tarumanegara",
+        "Majapahit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prasasti Yupa dari Kutai menjadi bukti kerajaan Hindu tertua di Indonesia.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "skh06",
+      "question": "Kerajaan maritim yang berpusat di Palembang adalah ...",
+      "options": [
+        "Majapahit",
+        "Sriwijaya",
+        "Mataram",
+        "Samudra Pasai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sriwijaya adalah kerajaan maritim yang berpusat di Palembang.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "skh07",
+      "question": "Pahlawan wanita dari Aceh yang memimpin perlawanan terhadap Belanda adalah ...",
+      "options": [
+        "Cut Nyak Dhien",
+        "Kartini",
+        "Dewi Sartika",
+        "Martha Christina Tiahahu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cut Nyak Dhien memimpin perlawanan rakyat Aceh terhadap Belanda.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "skh08",
+      "question": "Pertempuran Surabaya terjadi pada tanggal ...",
+      "options": [
+        "10 November 1945",
+        "17 Agustus 1945",
+        "1 Maret 1949",
+        "28 Oktober 1928"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pertempuran Surabaya terjadi pada 10 November 1945 dan kini diperingati sebagai Hari Pahlawan.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "skh09",
+      "question": "Dekrit Presiden 5 Juli 1959 kembali memberlakukan UUD ...",
+      "options": [
+        "1945",
+        "1950",
+        "1949",
+        "1956"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dekrit tersebut mengembalikan berlakunya UUD 1945.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "skh10",
+      "question": "Serangan Umum 1 Maret 1949 di Yogyakarta dipimpin oleh ...",
+      "options": [
+        "Soeharto",
+        "Sudirman",
+        "Hatta",
+        "Sukarno"
+      ],
+      "correctIndex": 0,
+      "explanation": "Serangan Umum 1 Maret 1949 dipimpin oleh Letkol Soeharto.",
+      "difficulty": "Sulit"
+    }
+  ]
+}

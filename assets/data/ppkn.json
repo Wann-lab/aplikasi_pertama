@@ -1,0 +1,137 @@
+{
+  "subjectId": "ppkn",
+  "subjectName": "PPKn",
+  "category": "Sosial",
+  "questions": [
+    {
+      "id": "ppk01",
+      "question": "Dasar negara Indonesia adalah ...",
+      "options": [
+        "UUD 1945",
+        "Pancasila",
+        "Bhinneka Tunggal Ika",
+        "Proklamasi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pancasila adalah dasar negara Indonesia.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "ppk02",
+      "question": "Semboyan negara Indonesia adalah ...",
+      "options": [
+        "Bhinneka Tunggal Ika",
+        "Garuda Pancasila",
+        "Merdeka atau mati",
+        "Sumpah pemuda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Semboyan negara Indonesia adalah Bhinneka Tunggal Ika.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "ppk03",
+      "question": "Lambang negara Indonesia adalah ...",
+      "options": [
+        "Garuda Pancasila",
+        "Merah Putih",
+        "Bendera",
+        "Burung Elang"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lambang negara Indonesia adalah Garuda Pancasila.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "ppk04",
+      "question": "Bunyi sila ke-3 Pancasila adalah ...",
+      "options": [
+        "Kemanusiaan yang adil dan beradab",
+        "Persatuan Indonesia",
+        "Ketuhanan Yang Maha Esa",
+        "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sila ke-3 berbunyi Persatuan Indonesia.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "ppk05",
+      "question": "Lembaga yang membuat undang-undang bersama presiden adalah ...",
+      "options": [
+        "MPR",
+        "DPR",
+        "MA",
+        "BPK"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dewan Perwakilan Rakyat (DPR) membuat undang-undang bersama presiden.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "ppk06",
+      "question": "Hak warga negara untuk menyampaikan pendapat dijamin oleh ...",
+      "options": [
+        "Pancasila",
+        "UUD 1945",
+        "Keppres",
+        "Peraturan daerah"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kebebasan menyampaikan pendapat dijamin dalam UUD 1945.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "ppk07",
+      "question": "Kekuasaan kehakiman di Indonesia dilaksanakan oleh ...",
+      "options": [
+        "Presiden",
+        "Mahkamah Agung dan badan peradilan di bawahnya",
+        "DPR",
+        "BPK"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kekuasaan kehakiman dilaksanakan oleh Mahkamah Agung dan badan peradilan di bawahnya.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "ppk08",
+      "question": "Pemilihan umum di Indonesia dilaksanakan setiap ... tahun sekali.",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pemilu dilaksanakan setiap lima tahun sekali.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "ppk09",
+      "question": "Pasal 1 ayat (2) UUD 1945 menyatakan bahwa kedaulatan berada di tangan ...",
+      "options": [
+        "Presiden",
+        "Rakyat",
+        "Dewan Perwakilan Rakyat",
+        "Mahkamah Konstitusi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "ppk10",
+      "question": "Sikap toleransi antarumat beragama dicerminkan dari sila ...",
+      "options": [
+        "Pertama",
+        "Kedua",
+        "Ketiga",
+        "Keempat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sila pertama, Ketuhanan Yang Maha Esa, mendasari sikap saling menghormati antarumat beragama.",
+      "difficulty": "Sulit"
+    }
+  ]
+}

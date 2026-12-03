@@ -1,0 +1,530 @@
+[
+  {
+    "id": "inf_s1_alpro",
+    "kodeMk": "202613370001 : INF1.61.1001",
+    "namaMk": "Algoritma & Pemrograman Dasar",
+    "semester": 1,
+    "sks": 3,
+    "dosen": "Dr. Eng. Rahmat Hidayat, M.Kom",
+    "durasiMenit": 15,
+    "colorValue": 4280171146,
+    "questions": [
+      {
+        "id": "q_alpro_1",
+        "pertanyaan": "Struktur kontrol yang digunakan untuk mengulang blok kode selama kondisi bernilai benar disebut...",
+        "opsi": [
+          "Percabangan (Selection)",
+          "Perulangan (Iteration / Looping)",
+          "Sekuensial (Sequence)",
+          "Deklarasi Variabel"
+        ],
+        "jawabanBenarIndex": 1,
+        "pembahasan": "Perulangan (looping) seperti for dan while mengeksekusi blok instruksi secara berulang selama kondisi terpenuhi."
+      },
+      {
+        "id": "q_alpro_2",
+        "pertanyaan": "Tipe data yang paling tepat untuk menyimpan nilai IPK mahasiswa (misalnya 3.85) adalah...",
+        "opsi": [
+          "int",
+          "bool",
+          "double / float",
+          "char"
+        ],
+        "jawabanBenarIndex": 2,
+        "pembahasan": "Bilangan pecahan atau desimal direpresentasikan menggunakan tipe data floating-point (double atau float)."
+      },
+      {
+        "id": "q_alpro_3",
+        "pertanyaan": "Simbol flowchart berbentuk belah ketupat (diamond) berfungsi untuk menunjukkan...",
+        "opsi": [
+          "Input / Output data",
+          "Proses perhitungan aritmatika",
+          "Keputusan / Kondisi (Decision)",
+          "Awal dan akhir program"
+        ],
+        "jawabanBenarIndex": 2,
+        "pembahasan": "Belah ketupat (Decision) digunakan untuk percabangan logika Ya/Tidak atau True/False."
+      }
+    ]
+  },
+  {
+    "id": "inf_s1_pti",
+    "kodeMk": "202613370002 : INF1.61.1002",
+    "namaMk": "Pengantar Teknologi Informasi & Sistem Komputer",
+    "semester": 1,
+    "sks": 2,
+    "dosen": "Fadhilah Putri, S.Kom, M.T",
+    "durasiMenit": 10,
+    "colorValue": 4285209927,
+    "questions": [
+      {
+        "id": "q_pti_1",
+        "pertanyaan": "Komponen CPU yang bertugas melakukan operasi aritmatika dan logika adalah...",
+        "opsi": [
+          "Control Unit (CU)",
+          "Arithmetic Logic Unit (ALU)",
+          "Register Cache",
+          "BIOS"
+        ],
+        "jawabanBenarIndex": 1,
+        "pembahasan": "ALU (Arithmetic Logic Unit) menangani seluruh perhitungan matematis dan perbandingan logika pada prosesor."
+      },
+      {
+        "id": "q_pti_2",
+        "pertanyaan": "Bilangan biner 1010 jika dikonversi ke dalam sistem bilangan desimal bernilai...",
+        "opsi": [
+          "8",
+          "10",
+          "12",
+          "14"
+        ],
+        "jawabanBenarIndex": 1,
+        "pembahasan": "(1×2³) + (0×2²) + (1×2¹) + (0×2⁰) = 8 + 0 + 2 + 0 = 10."
+      }
+    ]
+  },
+  {
+    "id": "inf_s2_strukdat",
+    "kodeMk": "202623370003 : INF1.61.2001",
+    "namaMk": "Struktur Data & Algoritma",
+    "semester": 2,
+    "sks": 3,
+    "dosen": "Prof. Dr. Hendra Saputra, M.Sc",
+    "durasiMenit": 15,
+    "colorValue": 4279784838,
+    "questions": [
+      {
+        "id": "q_sd_1",
+        "pertanyaan": "Struktur data yang menerapkan prinsip LIFO (Last In, First Out) adalah...",
+        "opsi": [
+          "Queue",
+          "Stack",
+          "Linked List",
+          "Binary Tree"
+        ],
+        "jawabanBenarIndex": 1,
+        "pembahasan": "Stack (tumpukan) mengeluarkan elemen yang paling terakhir dimasukkan terlebih dahulu (LIFO)."
+      },
+      {
+        "id": "q_sd_2",
+        "pertanyaan": "Kompleksitas waktu rata-rata algoritma Binary Search pada array terurut berukuran n adalah...",
+        "opsi": [
+          "O(n)",
+          "O(n²)",
+          "O(log n)",
+          "O(1)"
+        ],
+        "jawabanBenarIndex": 2,
+        "pembahasan": "Binary Search membagi ruang pencarian menjadi dua bagian di setiap langkah sehingga kompleksitasnya O(log n)."
+      },
+      {
+        "id": "q_sd_3",
+        "pertanyaan": "Struktur data antrean yang memproses data pertama masuk sebagai data pertama keluar disebut...",
+        "opsi": [
+          "Stack",
+          "Graph",
+          "Queue (FIFO)",
+          "Hash Table"
+        ],
+        "jawabanBenarIndex": 2,
+        "pembahasan": "Queue menggunakan mekanisme First In, First Out (FIFO)."
+      }
+    ]
+  },
+  {
+    "id": "inf_s2_basdat",
+    "kodeMk": "202623370004 : INF1.61.2002",
+    "namaMk": "Basis Data Relasional (SQL)",
+    "semester": 2,
+    "sks": 3,
+    "dosen": "Rina Oktaviani, M.Kom",
+    "durasiMenit": 15,
+    "colorValue": 4281558683,
+    "questions": [
+      {
+        "id": "q_db_1",
+        "pertanyaan": "Perintah SQL yang termasuk dalam kelompok DDL (Data Definition Language) adalah...",
+        "opsi": [
+          "SELECT",
+          "INSERT",
+          "CREATE TABLE",
+          "UPDATE"
+        ],
+        "jawabanBenarIndex": 2,
+        "pembahasan": "CREATE, ALTER, dan DROP adalah perintah DDL untuk mendefinisikan struktur skema tabel."
+      },
+      {
+        "id": "q_db_2",
+        "pertanyaan": "Atribut yang membedakan setiap baris record secara unik dalam sebuah tabel relasional disebut...",
+        "opsi": [
+          "Foreign Key",
+          "Primary Key",
+          "Candidate Index",
+          "Composite View"
+        ],
+        "jawabanBenarIndex": 1,
+        "pembahasan": "Primary Key menjamin setiap baris unik dan tidak boleh bernilai NULL."
+      }
+    ]
+  },
+  {
+    "id": "inf_s3_oop",
+    "kodeMk": "202613370005 : INF1.61.3001",
+    "namaMk": "Pemrograman Berorientasi Objek (OOP)",
+    "semester": 3,
+    "sks": 3,
+    "dosen": "Ahmad Fauzi, S.T, M.Kom",
+    "durasiMenit": 15,
+    "colorValue": 4284301431,
+    "questions": [
+      {
+        "id": "q_oop_1",
+        "pertanyaan": "Konsep OOP yang menyembunyikan detail implementasi internal dan membatasi akses langsung ke atribut class disebut...",
+        "opsi": [
+          "Polymorphism",
+          "Inheritance",
+          "Encapsulation",
+          "Abstraction"
+        ],
+        "jawabanBenarIndex": 2,
+        "pembahasan": "Encapsulation membungkus data dan method dalam satu class serta mengatur hak akses (private/public)."
+      },
+      {
+        "id": "q_oop_2",
+        "pertanyaan": "Kemampuan sebuah class turunan untuk mewarisi properti dan method dari class induk disebut...",
+        "opsi": [
+          "Inheritance",
+          "Overloading",
+          "Instantiation",
+          "Serialization"
+        ],
+        "jawabanBenarIndex": 0,
+        "pembahasan": "Inheritance (pewarisan) memungkinkan class anak menggunakan kembali atribut dan perilaku class induk."
+      }
+    ]
+  },
+  {
+    "id": "inf_s3_jarkom",
+    "kodeMk": "202613370006 : INF1.61.3002",
+    "namaMk": "Jaringan Komputer & Komunikasi Data",
+    "semester": 3,
+    "sks": 3,
+    "dosen": "Dedi Kurniawan, M.T",
+    "durasiMenit": 15,
+    "colorValue": 4279204464,
+    "questions": [
+      {
+        "id": "q_jk_1",
+        "pertanyaan": "Perangkat jaringan yang bekerja pada Layer 3 (Network Layer) OSI untuk menentukan rute paket antar jaringan adalah...",
+        "opsi": [
+          "Hub",
+          "Switch Unmanaged",
+          "Router",
+          "Repeater"
+        ],
+        "jawabanBenarIndex": 2,
+        "pembahasan": "Router meneruskan paket data berdasarkan alamat IP pada Network Layer (Layer 3)."
+      },
+      {
+        "id": "q_jk_2",
+        "pertanyaan": "Protokol yang digunakan untuk menerjemahkan nama domain seperti smile.unp.ac.id menjadi alamat IP adalah...",
+        "opsi": [
+          "DHCP",
+          "DNS",
+          "FTP",
+          "SMTP"
+        ],
+        "jawabanBenarIndex": 1,
+        "pembahasan": "DNS (Domain Name System) memetakan nama domain yang mudah dibaca manusia ke alamat IP server."
+      }
+    ]
+  },
+  {
+    "id": "inf_s4_web",
+    "kodeMk": "202623370007 : INF1.61.4001",
+    "namaMk": "Pemrograman Web Full-Stack",
+    "semester": 4,
+    "sks": 3,
+    "dosen": "Nadia Permata, M.Kom",
+    "durasiMenit": 15,
+    "colorValue": 4286127433,
+    "questions": [
+      {
+        "id": "q_web_1",
+        "pertanyaan": "Kode status HTTP 404 menandakan bahwa...",
+        "opsi": [
+          "Server mengalami crash internal",
+          "Permintaan berhasil diproses",
+          "Halaman atau resource tidak ditemukan",
+          "Akses ditolak karena belum login"
+        ],
+        "jawabanBenarIndex": 2,
+        "pembahasan": "HTTP 404 Not Found berarti server tidak menemukan URL/resource yang diminta klien."
+      },
+      {
+        "id": "q_web_2",
+        "pertanyaan": "Dalam arsitektur MVC (seperti Laravel), bagian yang bertugas menangani logika bisnis dan interaksi ke database adalah...",
+        "opsi": [
+          "View",
+          "Model",
+          "Blade Template",
+          "CSS Asset"
+        ],
+        "jawabanBenarIndex": 1,
+        "pembahasan": "Model merepresentasikan struktur data dan aturan bisnis aplikasi yang terhubung ke database."
+      }
+    ]
+  },
+  {
+    "id": "inf_s4_rpl",
+    "kodeMk": "202623370008 : INF1.61.4002",
+    "namaMk": "Rekayasa Perangkat Lunak (RPL)",
+    "semester": 4,
+    "sks": 3,
+    "dosen": "Dr. Yuliana Sari, M.Kom",
+    "durasiMenit": 15,
+    "colorValue": 4280903284,
+    "questions": [
+      {
+        "id": "q_rpl_1",
+        "pertanyaan": "Dokumen spesifikasi kebutuhan perangkat lunak yang merinci kebutuhan fungsional dan non-fungsional disebut...",
+        "opsi": [
+          "SRS (Software Requirements Specification)",
+          "ERD",
+          "User Manual",
+          "Changelog"
+        ],
+        "jawabanBenarIndex": 0,
+        "pembahasan": "SRS menjadi acuan kontrak teknis antara pengembang dan pemangku kepentingan."
+      },
+      {
+        "id": "q_rpl_2",
+        "pertanyaan": "Diagram UML yang menggambarkan interaksi antara aktor (pengguna) dengan fitur-fitur sistem adalah...",
+        "opsi": [
+          "Class Diagram",
+          "Use Case Diagram",
+          "Deployment Diagram",
+          "Component Diagram"
+        ],
+        "jawabanBenarIndex": 1,
+        "pembahasan": "Use Case Diagram memetakan kebutuhan fungsional sistem dari sudut pandang aktor."
+      }
+    ]
+  },
+  {
+    "id": "inf_s5_mobile",
+    "kodeMk": "202613370009 : INF1.61.5001",
+    "namaMk": "Pemrograman Aplikasi Mobile (Flutter)",
+    "semester": 5,
+    "sks": 3,
+    "dosen": "Rizki Ramadhan, M.Kom",
+    "durasiMenit": 15,
+    "colorValue": 4278355355,
+    "questions": [
+      {
+        "id": "q_mob_1",
+        "pertanyaan": "Widget di Flutter yang mempertahankan state internal yang dapat berubah selama siklus hidupnya adalah...",
+        "opsi": [
+          "StatelessWidget",
+          "StatefulWidget",
+          "InheritedTheme",
+          "ConstBox"
+        ],
+        "jawabanBenarIndex": 1,
+        "pembahasan": "StatefulWidget memiliki objek State yang dapat memanggil setState() untuk memperbarui UI."
+      },
+      {
+        "id": "q_mob_2",
+        "pertanyaan": "File konfigurasi utama di project Flutter untuk mendaftarkan package dan aset gambar/JSON adalah...",
+        "opsi": [
+          "AndroidManifest.xml",
+          "build.gradle",
+          "pubspec.yaml",
+          "analysis_options.yaml"
+        ],
+        "jawabanBenarIndex": 2,
+        "pembahasan": "pubspec.yaml mengatur metadata aplikasi, dependensi library, font, dan folder assets."
+      }
+    ]
+  },
+  {
+    "id": "inf_s5_ai",
+    "kodeMk": "202613370010 : INF1.61.5002",
+    "namaMk": "Kecerdasan Buatan (Artificial Intelligence)",
+    "semester": 5,
+    "sks": 3,
+    "dosen": "Dr. Ir. Syamsul Bahri, M.T",
+    "durasiMenit": 15,
+    "colorValue": 4283315338,
+    "questions": [
+      {
+        "id": "q_ai_1",
+        "pertanyaan": "Algoritma pencarian heuristik yang menggabungkan biaya aktual g(n) dan estimasi h(n) adalah...",
+        "opsi": [
+          "Breadth-First Search (BFS)",
+          "Depth-First Search (DFS)",
+          "A* (A-Star) Search",
+          "Linear Search"
+        ],
+        "jawabanBenarIndex": 2,
+        "pembahasan": "A* mengevaluasi f(n) = g(n) + h(n) untuk menemukan jalur terpendek secara optimal."
+      },
+      {
+        "id": "q_ai_2",
+        "pertanyaan": "Cabang AI yang memungkinkan sistem belajar pola dari data tanpa diprogram aturan eksplisit satu per satu adalah...",
+        "opsi": [
+          "Machine Learning",
+          "Compiler Design",
+          "Relational Algebra",
+          "Raster Graphics"
+        ],
+        "jawabanBenarIndex": 0,
+        "pembahasan": "Machine Learning melatih model menggunakan data historis untuk melakukan prediksi atau klasifikasi."
+      }
+    ]
+  },
+  {
+    "id": "inf_s6_datamining",
+    "kodeMk": "202623370011 : INF1.61.6001",
+    "namaMk": "Data Mining & Machine Learning",
+    "semester": 6,
+    "sks": 3,
+    "dosen": "Dr. Yenni Kurniawati, M.Si",
+    "durasiMenit": 20,
+    "colorValue": 4285209927,
+    "questions": [
+      {
+        "id": "q_dm_1",
+        "pertanyaan": "Algoritma association rule mining yang menggunakan struktur pohon terkompresi tanpa candidate generation berulang adalah...",
+        "opsi": [
+          "K-Means",
+          "FP-Growth",
+          "Naive Bayes",
+          "DBSCAN"
+        ],
+        "jawabanBenarIndex": 1,
+        "pembahasan": "FP-Growth membangun Frequent Pattern Tree sehingga lebih cepat dibanding Apriori pada dataset besar."
+      },
+      {
+        "id": "q_dm_2",
+        "pertanyaan": "Metrik evaluasi pada association rule yang mengukur seberapa sering item A dan B muncul bersamaan dibanding keseluruhan transaksi adalah...",
+        "opsi": [
+          "Support",
+          "Lift",
+          "Recall",
+          "Epoch"
+        ],
+        "jawabanBenarIndex": 0,
+        "pembahasan": "Support(A -> B) = P(A ∪ B), yaitu proporsi transaksi yang memuat kedua itemset."
+      }
+    ]
+  },
+  {
+    "id": "inf_s6_cyber",
+    "kodeMk": "202623370012 : INF1.61.6002",
+    "namaMk": "Keamanan Siber & Kriptografi",
+    "semester": 6,
+    "sks": 3,
+    "dosen": "Ir. Hendri Wijaya, M.Kom, CEH",
+    "durasiMenit": 15,
+    "colorValue": 4280171146,
+    "questions": [
+      {
+        "id": "q_sec_1",
+        "pertanyaan": "Tiga pilar utama keamanan informasi (CIA Triad) terdiri dari...",
+        "opsi": [
+          "Confidentiality, Integrity, Availability",
+          "Control, Inspection, Authentication",
+          "Cipher, Internet, Access",
+          "Cloud, Interface, Audit"
+        ],
+        "jawabanBenarIndex": 0,
+        "pembahasan": "CIA Triad menjaga kerahasiaan data, keutuhan data, dan ketersediaan layanan."
+      },
+      {
+        "id": "q_sec_2",
+        "pertanyaan": "Serangan injeksi kode SQL berbahaya melalui kolom input form aplikasi web dikenal sebagai...",
+        "opsi": [
+          "Cross-Site Scripting (XSS)",
+          "SQL Injection (SQLi)",
+          "DDoS Amplification",
+          "ARP Spoofing"
+        ],
+        "jawabanBenarIndex": 1,
+        "pembahasan": "SQL Injection memanipulasi query database akibat input pengguna tidak disanitasi atau tidak memakai prepared statement."
+      }
+    ]
+  },
+  {
+    "id": "inf_s7_cloud",
+    "kodeMk": "202613370013 : INF1.61.7001",
+    "namaMk": "Komputasi Awan (Cloud Computing) & DevOps",
+    "semester": 7,
+    "sks": 3,
+    "dosen": "Bayu Pratama, M.Kom",
+    "durasiMenit": 15,
+    "colorValue": 4279784838,
+    "questions": [
+      {
+        "id": "q_cld_1",
+        "pertanyaan": "Model layanan cloud yang menyediakan platform siap pakai untuk deploy kode tanpa mengelola OS atau server fisik adalah...",
+        "opsi": [
+          "IaaS (Infrastructure as a Service)",
+          "PaaS (Platform as a Service)",
+          "On-Premise Bare Metal",
+          "Firmware as a Service"
+        ],
+        "jawabanBenarIndex": 1,
+        "pembahasan": "PaaS mengelola infrastruktur dan runtime sehingga developer fokus pada kode dan data aplikasi."
+      },
+      {
+        "id": "q_cld_2",
+        "pertanyaan": "Platform kontainerisasi yang membungkus aplikasi beserta seluruh dependensinya ke dalam image terisolasi adalah...",
+        "opsi": [
+          "Docker",
+          "Apache Cordova",
+          "phpMyAdmin",
+          "Wireshark"
+        ],
+        "jawabanBenarIndex": 0,
+        "pembahasan": "Docker mengemas aplikasi dan dependensinya dalam container agar berjalan konsisten di berbagai environment."
+      }
+    ]
+  },
+  {
+    "id": "inf_s8_kapita",
+    "kodeMk": "202623370014 : INF1.61.8001",
+    "namaMk": "Kapita Selekta & Evaluasi Tugas Akhir Informatika",
+    "semester": 8,
+    "sks": 2,
+    "dosen": "Tim Penguji Skripsi Informatika UNP",
+    "durasiMenit": 20,
+    "colorValue": 4286127433,
+    "questions": [
+      {
+        "id": "q_ta_1",
+        "pertanyaan": "Pengujian perangkat lunak yang berfokus pada verifikasi kesesuaian fungsi input-output tanpa melihat struktur kode internal disebut...",
+        "opsi": [
+          "White-Box Testing",
+          "Black-Box Testing",
+          "Unit Profiling",
+          "Static Code Analysis"
+        ],
+        "jawabanBenarIndex": 1,
+        "pembahasan": "Black-Box Testing menguji fungsionalitas sistem berdasarkan skenario pengguna dan spesifikasi kebutuhan."
+      },
+      {
+        "id": "q_ta_2",
+        "pertanyaan": "Metode pengujian usability cepat menggunakan 10 pertanyaan skala Likert untuk mengukur kelayakan aplikasi adalah...",
+        "opsi": [
+          "System Usability Scale (SUS)",
+          "SQL Benchmark",
+          "Big-O Notation",
+          "Cyclomatic Complexity"
+        ],
+        "jawabanBenarIndex": 0,
+        "pembahasan": "System Usability Scale (SUS) menghasilkan skor 0–100 untuk mengevaluasi kemudahan penggunaan aplikasi."
+      }
+    ]
+  }
+]

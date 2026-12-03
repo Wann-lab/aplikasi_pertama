@@ -1,0 +1,137 @@
+{
+  "subjectId": "fisika",
+  "subjectName": "Fisika Dasar",
+  "category": "Sains",
+  "questions": [
+    {
+      "id": "fis01",
+      "question": "Satuan SI untuk daya adalah ...",
+      "options": [
+        "Joule",
+        "Watt",
+        "Newton",
+        "Pascal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Daya diukur dalam watt (W), yaitu joule per detik.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "fis02",
+      "question": "Besaran yang memiliki nilai dan arah disebut besaran ...",
+      "options": [
+        "Skalar",
+        "Vektor",
+        "Pokok",
+        "Turunan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vektor memiliki nilai dan arah, contohnya kecepatan dan gaya.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "fis03",
+      "question": "Rumus kecepatan rata-rata adalah ...",
+      "options": [
+        "v = s / t",
+        "v = t / s",
+        "v = s × t",
+        "v = a × t"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kecepatan adalah jarak tempuh dibagi waktu tempuh.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "fis04",
+      "question": "Hukum Newton II menyatakan bahwa F = ...",
+      "options": [
+        "m × v",
+        "m × a",
+        "m / a",
+        "a / m"
+      ],
+      "correctIndex": 1,
+      "explanation": "F = m × a: gaya sebanding dengan massa dan percepatan.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "fis05",
+      "question": "Energi kinetik benda bermassa m dengan kecepatan v adalah ...",
+      "options": [
+        "m × v",
+        "½ m v²",
+        "m g h",
+        "m v"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ek = ½ m v².",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "fis06",
+      "question": "Hukum Ohm menyatakan bahwa V = I × ...",
+      "options": [
+        "R",
+        "P",
+        "C",
+        "L"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tegangan sama dengan arus dikali hambatan.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "fis07",
+      "question": "Peristiwa berbeloknya gelombang saat melewati celah disebut ...",
+      "options": [
+        "Refleksi",
+        "Refraksi",
+        "Difraksi",
+        "Interferensi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Difraksi adalah pembelokan gelombang saat melewati celah atau rintangan.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "fis08",
+      "question": "Satuan frekuensi dalam SI adalah ...",
+      "options": [
+        "Hertz",
+        "Joule",
+        "Pascal",
+        "Ohm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Frekuensi diukur dalam hertz (Hz), yaitu getaran per detik.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "fis09",
+      "question": "Benda jatuh bebas dari diam dengan g = 10 m/s². Setelah 2 detik kecepatannya ...",
+      "options": [
+        "10 m/s",
+        "20 m/s",
+        "5 m/s",
+        "40 m/s"
+      ],
+      "correctIndex": 1,
+      "explanation": "v = g × t = 10 × 2 = 20 m/s.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "fis10",
+      "question": "Tegangan 12 V mengalir arus 2 A melalui hambatan. Besar hambatannya ...",
+      "options": [
+        "6 Ω",
+        "24 Ω",
+        "2 Ω",
+        "12 Ω"
+      ],
+      "correctIndex": 0,
+      "explanation": "R = V / I = 12 / 2 = 6 Ω.",
+      "difficulty": "Sulit"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subjectId": "bahasa_indonesia",
+  "subjectName": "Bahasa Indonesia",
+  "category": "Literasi & Umum",
+  "questions": [
+    {
+      "id": "idn01",
+      "question": "Ejaan baku dari kata 'resiko' adalah ...",
+      "options": [
+        "Resiko",
+        "Risiko",
+        "Resyiko",
+        "Risyiko"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ejaan baku yang sesuai KBBI adalah risiko.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "idn02",
+      "question": "Kata 'di' sebagai kata depan ditulis ...",
+      "options": [
+        "Serangkai dengan kata yang mengikutinya",
+        "Terpisah dari kata yang mengikutinya",
+        "Dengan tanda hubung",
+        "Dengan huruf kapital"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kata depan di ditulis terpisah dari kata yang mengikutinya.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "idn03",
+      "question": "Gagasan utama sebuah paragraf biasanya terdapat pada ...",
+      "options": [
+        "Kalimat pertama saja",
+        "Kalimat utama",
+        "Kalimat penjelas",
+        "Kata penghubung"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kalimat utama dapat berada di awal, tengah, atau akhir paragraf.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "idn04",
+      "question": "Majas yang memberi sifat manusia pada benda mati disebut ...",
+      "options": [
+        "Metafora",
+        "Personifikasi",
+        "Hiperbola",
+        "Ironi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Personifikasi memberi sifat manusia pada benda mati.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "idn05",
+      "question": "Kata baku dari 'apotik' adalah ...",
+      "options": [
+        "Apotek",
+        "Apotik",
+        "Apoteque",
+        "Apotiq"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ejaan baku yang benar adalah apotek.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "idn06",
+      "question": "Karya sastra berbentuk cerita pendek dengan alur singkat disebut ...",
+      "options": [
+        "Novel",
+        "Cerpen",
+        "Pantun",
+        "Gurindam"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cerpen (cerita pendek) memiliki alur dan tokoh yang terbatas.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "idn07",
+      "question": "Pantun biasanya terdiri dari ... baris pada setiap bait.",
+      "options": [
+        "Dua",
+        "Empat",
+        "Enam",
+        "Delapan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pantun umumnya memiliki empat baris: sampiran dan isi.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "idn08",
+      "question": "Kalimat efektif adalah kalimat yang ...",
+      "options": [
+        "Panjang dan rumit",
+        "Hemat, lugas, dan jelas maknanya",
+        "Banyak memakai kata sifat",
+        "Ditulis dengan huruf kapital semua"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kalimat efektif hemat kata, lugas, dan tidak menimbulkan salah tafsir.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "idn09",
+      "question": "Kata penghubung yang menyatakan sebab adalah ...",
+      "options": [
+        "Karena",
+        "Walaupun",
+        "Sedangkan",
+        "Lalu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Karena menyatakan sebab; akibatnya biasa diikuti kata maka.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "idn10",
+      "question": "Ringkasan teks yang baik memuat ...",
+      "options": [
+        "Semua detail teks asli",
+        "Gagasan utama dengan bahasa sendiri",
+        "Kutipan langsung terpanjang",
+        "Opini penulis saja"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ringkasan menyampaikan gagasan utama dengan bahasa sendiri.",
+      "difficulty": "Sulit"
+    }
+  ]
+}

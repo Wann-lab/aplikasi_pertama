@@ -1,0 +1,137 @@
+{
+  "subjectId": "kimia",
+  "subjectName": "Kimia Dasar",
+  "category": "Sains",
+  "questions": [
+    {
+      "id": "kim01",
+      "question": "Lambang kimia untuk unsur natrium adalah ...",
+      "options": [
+        "Na",
+        "N",
+        "Ni",
+        "Nb"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lambang natrium adalah Na.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "kim02",
+      "question": "Jumlah proton pada atom disebut ...",
+      "options": [
+        "Massa atom",
+        "Nomor atom",
+        "Nomor massa",
+        "Jumlah neutron"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nomor atom sama dengan jumlah proton.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "kim03",
+      "question": "Campuran yang komponennya tidak dapat dibedakan secara kasatmata disebut ...",
+      "options": [
+        "Suspensi",
+        "Larutan",
+        "Emulsi",
+        "Koloid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Larutan bersifat homogen.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "kim04",
+      "question": "Massa molar air (H₂O) dengan Ar H = 1 dan O = 16 adalah ...",
+      "options": [
+        "16 g/mol",
+        "18 g/mol",
+        "17 g/mol",
+        "20 g/mol"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 × 1 + 16 = 18 g/mol.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "kim05",
+      "question": "Larutan dengan pH 3 bersifat ...",
+      "options": [
+        "Basa",
+        "Netral",
+        "Asam",
+        "Garam"
+      ],
+      "correctIndex": 2,
+      "explanation": "pH kurang dari 7 bersifat asam.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "kim06",
+      "question": "Reaksi asam dan basa menghasilkan garam dan ...",
+      "options": [
+        "Oksigen",
+        "Air",
+        "Hidrogen",
+        "Karbon dioksida"
+      ],
+      "correctIndex": 1,
+      "explanation": "Netralisasi: asam + basa menghasilkan garam dan air.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "kim07",
+      "question": "Ikatan antara atom yang saling berbagi pasangan elektron disebut ikatan ...",
+      "options": [
+        "Ionik",
+        "Kovalen",
+        "Logam",
+        "Hidrogen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ikatan kovalen terbentuk dari pemakaian bersama elektron.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "kim08",
+      "question": "Perubahan wujud dari padat menjadi cair disebut ...",
+      "options": [
+        "Menguap",
+        "Mencair",
+        "Membeku",
+        "Menyublim"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mencair (melebur) adalah perubahan dari padat ke cair.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "kim09",
+      "question": "Bilangan Avogadro bernilai kira-kira ...",
+      "options": [
+        "6,02 × 10²³",
+        "3,0 × 10⁸",
+        "9,8",
+        "1,6 × 10⁻¹⁹"
+      ],
+      "correctIndex": 0,
+      "explanation": "Satu mol berisi sekitar 6,02 × 10²³ partikel.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "kim10",
+      "question": "Unsur dengan nomor atom 11 (Na) termasuk golongan ...",
+      "options": [
+        "IA",
+        "IIA",
+        "VIIA",
+        "VIIIA"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na berkonfigurasi 2-8-1 dengan 1 elektron valensi, sehingga golongan IA.",
+      "difficulty": "Sulit"
+    }
+  ]
+}

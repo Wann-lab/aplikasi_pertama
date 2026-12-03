@@ -1,0 +1,19 @@
+<!-- Salin tag <uses-permission> berikut ke dalam file:
+     android/app/src/main/AndroidManifest.xml (tepat di atas tag <application>) -->
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Izin Internet -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <!-- Izin Kamera & Galeri (Modul 6) -->
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+
+    <!-- Izin Lokasi GPS (Modul 6) -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+
+    <!-- Izin Push Notification Android 13+ (Modul 6) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+</manifest>

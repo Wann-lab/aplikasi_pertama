@@ -1,0 +1,255 @@
+{
+  "jurusan": "Teknik Informatika",
+  "mata_kuliah": [
+    {
+      "id": "if_pbp",
+      "kode": "IF-301",
+      "nama": "Pemrograman Berbasis Platform",
+      "semester": 5,
+      "deskripsi": "Pengembangan aplikasi mobile lintas platform menggunakan Flutter, Dart, State Management Provider, REST API, SQLite, dan fitur native perangkat.",
+      "materi": [
+        {
+          "id": "mat_pbp_1",
+          "judul": "Arsitektur Widget & State Management Provider",
+          "ringkasan": "Flutter membangun antarmuka menggunakan pohon widget (Widget Tree) yang bersifat deklaratif. StatelessWidget digunakan untuk tampilan statis, sedangkan StatefulWidget dan ChangeNotifierProvider mengelola state dinamis agar UI otomatis diperbarui saat data berubah.",
+          "poin_penting": [
+            "Gunakan Selector atau Consumer untuk membatasi rebuild hanya pada widget yang membutuhkan data.",
+            "Pisahkan logika bisnis ke dalam folder providers dan services (Clean Architecture).",
+            "Gunakan kata kunci const pada widget statis untuk efisiensi memori."
+          ]
+        },
+        {
+          "id": "mat_pbp_2",
+          "judul": "Penyimpanan Lokal SQLite & Komunikasi REST API",
+          "ringkasan": "Aplikasi mobile modern membutuhkan kombinasi penyimpanan lokal (SQLite dan SharedPreferences) untuk mode offline serta komunikasi REST API menggunakan metode HTTP GET dan POST untuk sinkronisasi data server dalam format JSON.",
+          "poin_penting": [
+            "Gunakan pola Singleton pada DatabaseHelper SQLite agar koneksi database tidak menumpuk.",
+            "Selalu terapkan batas waktu (.timeout) dan blok try-catch saat memanggil endpoint REST API.",
+            "Simpan token autentikasi sensitif menggunakan FlutterSecureStorage."
+          ]
+        }
+      ],
+      "soal": [
+        {
+          "id": "q_pbp_1",
+          "mata_kuliah_id": "if_pbp",
+          "pertanyaan": "Widget pada Flutter yang digunakan untuk membatasi proses rebuild hanya pada bagian UI tertentu saat nilai spesifik di dalam ChangeNotifier berubah adalah...",
+          "pilihan": [
+            "Selector",
+            "Container",
+            "StatelessWidget",
+            "SingleChildScrollView"
+          ],
+          "jawaban_benar": 0,
+          "pembahasan": "Selector menyaring properti tertentu dari Provider sehingga widget hanya di-rebuild jika nilai yang dipilih benar-benar berubah."
+        },
+        {
+          "id": "q_pbp_2",
+          "mata_kuliah_id": "if_pbp",
+          "pertanyaan": "Metode HTTP yang paling tepat digunakan saat aplikasi Flutter mengirimkan data usulan soal baru ke server REST API adalah...",
+          "pilihan": [
+            "HTTP GET",
+            "HTTP POST",
+            "HTTP HEAD",
+            "HTTP OPTIONS"
+          ],
+          "jawaban_benar": 1,
+          "pembahasan": "HTTP POST digunakan untuk mengirimkan payload data baru (seperti JSON) ke server untuk diproses atau disimpan."
+        },
+        {
+          "id": "q_pbp_3",
+          "mata_kuliah_id": "if_pbp",
+          "pertanyaan": "Callback pada package sqflite yang dijalankan otomatis ketika versi database lokal dinaikkan (misalnya dari versi 1 ke versi 2) adalah...",
+          "pilihan": [
+            "onCreate",
+            "onUpgrade",
+            "onConfigure",
+            "onOpen"
+          ],
+          "jawaban_benar": 1,
+          "pembahasan": "onUpgrade dipanggil saat nomor versi database baru lebih tinggi daripada versi yang tersimpan di perangkat, sehingga migrasi tabel (ALTER TABLE) aman dijalankan."
+        },
+        {
+          "id": "q_pbp_4",
+          "mata_kuliah_id": "if_pbp",
+          "pertanyaan": "Mengapa token autentikasi pengguna sebaiknya disimpan di FlutterSecureStorage dibandingkan SharedPreferences biasa?",
+          "pilihan": [
+            "Karena FlutterSecureStorage mengenkripsi data menggunakan KeyStore/Keychain sistem operasi",
+            "Karena SharedPreferences tidak mendukung tipe data String",
+            "Karena FlutterSecureStorage otomatis menghapus data setiap 5 menit",
+            "Karena SharedPreferences hanya bisa berjalan saat offline"
+          ],
+          "jawaban_benar": 0,
+          "pembahasan": "FlutterSecureStorage memanfaatkan Android KeyStore dan iOS Keychain untuk mengenkripsi kredensial sensitif sehingga tidak tersimpan dalam bentuk plaintext."
+        }
+      ]
+    },
+    {
+      "id": "if_sdata",
+      "kode": "IF-202",
+      "nama": "Struktur Data & Algoritma",
+      "semester": 3,
+      "deskripsi": "Analisis kompleksitas waktu dan ruang (Big-O), struktur data linear (Stack, Queue, Linked List), pohon (Tree), graf, serta algoritma pencarian dan pengurutan.",
+      "materi": [
+        {
+          "id": "mat_sd_1",
+          "judul": "Kompleksitas Algoritma (Notasi Big-O) & Pencarian",
+          "ringkasan": "Notasi Big-O mengukur efisiensi algoritma berdasarkan pertumbuhan ukuran input (n). Linear Search memiliki kompleksitas O(n), sedangkan Binary Search pada data terurut mencapai efisiensi logaritmik O(log n).",
+          "poin_penting": [
+            "O(1): Waktu akses konstan, contohnya akses elemen array berdasarkan indeks atau lookup Hash Map.",
+            "O(log n): Ukuran masalah dibagi dua setiap langkah, contohnya Binary Search.",
+            "O(n log n): Kompleksitas rata-rata algoritma pengurutan efisien seperti Merge Sort dan Quick Sort."
+          ]
+        }
+      ],
+      "soal": [
+        {
+          "id": "q_sd_1",
+          "mata_kuliah_id": "if_sdata",
+          "pertanyaan": "Berapakah kompleksitas waktu kasus terburuk (worst-case) dari algoritma Binary Search pada array terurut berukuran n elemen?",
+          "pilihan": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+          ],
+          "jawaban_benar": 1,
+          "pembahasan": "Binary Search membagi ruang pencarian menjadi dua bagian di setiap iterasi sehingga membutuhkan maksimal log2(n) langkah."
+        },
+        {
+          "id": "q_sd_2",
+          "mata_kuliah_id": "if_sdata",
+          "pertanyaan": "Struktur data yang menerapkan prinsip LIFO (Last In, First Out) dan sering digunakan untuk melacak tumpukan navigasi layar (Navigator stack) adalah...",
+          "pilihan": [
+            "Queue",
+            "Stack",
+            "Binary Heap",
+            "Graph"
+          ],
+          "jawaban_benar": 1,
+          "pembahasan": "Stack bekerja dengan prinsip Last In, First Out (elemen terakhir yang masuk dengan push akan pertama kali keluar saat pop)."
+        },
+        {
+          "id": "q_sd_3",
+          "mata_kuliah_id": "if_sdata",
+          "pertanyaan": "Struktur data yang paling cocok untuk memodelkan antrean penjadwalan proses CPU dengan prinsip FIFO (First In, First Out) adalah...",
+          "pilihan": [
+            "Stack",
+            "Queue",
+            "Hash Set",
+            "Binary Search Tree"
+          ],
+          "jawaban_benar": 1,
+          "pembahasan": "Queue memproses elemen sesuai urutan kedatangan (First In, First Out)."
+        }
+      ]
+    },
+    {
+      "id": "if_basdat",
+      "kode": "IF-204",
+      "nama": "Sistem Basis Data",
+      "semester": 3,
+      "deskripsi": "Perancangan Entity-Relationship Diagram (ERD), normalisasi tabel relasional, kueri SQL tingkat lanjut, transaksi ACID, serta perbandingan SQL dan NoSQL.",
+      "materi": [
+        {
+          "id": "mat_bd_1",
+          "judul": "Normalisasi Database & Properti Transaksi ACID",
+          "ringkasan": "Normalisasi bertujuan menghilangkan redundansi data dan anomali pembaruan (insert, update, delete anomaly). Sementara transaksi database harus memenuhi prinsip ACID (Atomicity, Consistency, Isolation, Durability).",
+          "poin_penting": [
+            "1NF mengharuskan setiap atribut bernilai atomik (tidak bernilai ganda).",
+            "2NF menghilangkan ketergantungan parsial terhadap sebagian Primary Key.",
+            "3NF menghilangkan ketergantungan transitif antar atribut non-kunci."
+          ]
+        }
+      ],
+      "soal": [
+        {
+          "id": "q_bd_1",
+          "mata_kuliah_id": "if_basdat",
+          "pertanyaan": "Bentuk normal dalam basis data relasional yang mensyaratkan tidak adanya ketergantungan transitif antara atribut non-kunci adalah...",
+          "pilihan": [
+            "1NF (First Normal Form)",
+            "2NF (Second Normal Form)",
+            "3NF (Third Normal Form)",
+            "Unnormalized Form"
+          ],
+          "jawaban_benar": 2,
+          "pembahasan": "3NF memastikan tabel sudah memenuhi 2NF dan tidak ada atribut non-primary-key yang bergantung pada atribut non-primary-key lainnya."
+        },
+        {
+          "id": "q_bd_2",
+          "mata_kuliah_id": "if_basdat",
+          "pertanyaan": "Dalam properti transaksi ACID, sifat yang menjamin bahwa seluruh operasi dalam satu transaksi dijalankan semuanya atau dibatalkan seluruhnya (rollback) jika terjadi kegagalan adalah...",
+          "pilihan": [
+            "Atomicity",
+            "Consistency",
+            "Isolation",
+            "Durability"
+          ],
+          "jawaban_benar": 0,
+          "pembahasan": "Atomicity menjamin prinsip 'all-or-nothing' pada setiap transaksi basis data."
+        },
+        {
+          "id": "q_bd_3",
+          "mata_kuliah_id": "if_basdat",
+          "pertanyaan": "Manakah pernyataan yang tepat mengenai perbedaan database SQL (seperti SQLite/PostgreSQL) dan NoSQL (seperti Cloud Firestore)?",
+          "pilihan": [
+            "SQL menggunakan skema tabel relasional terstruktur, sedangkan NoSQL menyimpan dokumen/key-value dengan skema fleksibel",
+            "SQL tidak mendukung kueri pencarian data",
+            "NoSQL hanya bisa berjalan tanpa koneksi jaringan",
+            "SQL tidak memiliki konsep Primary Key"
+          ],
+          "jawaban_benar": 0,
+          "pembahasan": "Database relasional (SQL) memakai tabel dengan skema tetap dan relasi antar kunci, sedangkan database dokumen (NoSQL) menyimpan data dalam koleksi dokumen JSON yang fleksibel."
+        }
+      ]
+    },
+    {
+      "id": "if_jarkom",
+      "kode": "IF-305",
+      "nama": "Jaringan Komputer & Keamanan Siber",
+      "semester": 5,
+      "deskripsi": "Arsitektur protokol TCP/IP dan OSI Layer, pengalamatan IP, protokol HTTP/HTTPS, enkripsi data, dan mitigasi kerentanan keamanan aplikasi.",
+      "materi": [
+        {
+          "id": "mat_jk_1",
+          "judul": "Protokol HTTPS, TLS & Autentikasi Token",
+          "ringkasan": "HTTPS mengamankan pertukaran data antara klien dan server menggunakan enkripsi Transport Layer Security (TLS) sehingga mencegah penyadapan (Man-in-the-Middle) dan menjaga integritas payload JSON.",
+          "poin_penting": [
+            "Port standar HTTP adalah 80, sedangkan HTTPS menggunakan port 443.",
+            "Kode status HTTP 200 menandakan sukses, 401 berarti Unauthorized (token tidak valid), dan 404 berarti resource tidak ditemukan.",
+            "Selalu validasi sertifikat TLS dan jangan menonaktifkan SSL verification di aplikasi produksi."
+          ]
+        }
+      ],
+      "soal": [
+        {
+          "id": "q_jk_1",
+          "mata_kuliah_id": "if_jarkom",
+          "pertanyaan": "Kode status respons HTTP yang menunjukkan bahwa permintaan ditolak server karena kredensial atau token autentikasi tidak valid/kedaluwarsa adalah...",
+          "pilihan": [
+            "200 OK",
+            "201 Created",
+            "401 Unauthorized",
+            "500 Internal Server Error"
+          ],
+          "jawaban_benar": 2,
+          "pembahasan": "HTTP 401 Unauthorized menandakan klien belum terautentikasi atau token akses yang dikirim tidak sah."
+        },
+        {
+          "id": "q_jk_2",
+          "mata_kuliah_id": "if_jarkom",
+          "pertanyaan": "Lapisan pada model OSI yang bertanggung jawab dalam menentukan rute pengiriman paket antar jaringan menggunakan alamat IP adalah...",
+          "pilihan": [
+            "Physical Layer",
+            "Data Link Layer",
+            "Network Layer",
+            "Application Layer"
+          ],
+          "jawaban_benar": 2,
+          "pembahasan": "Network Layer (Layer 3) menangani pengalamatan logis (IP) dan routing paket dari sumber ke tujuan."
+        }
+      ]
+    }
+  ]
+}

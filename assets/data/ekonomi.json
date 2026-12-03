@@ -1,0 +1,137 @@
+{
+  "subjectId": "ekonomi",
+  "subjectName": "Ekonomi Dasar",
+  "category": "Sosial",
+  "questions": [
+    {
+      "id": "eko01",
+      "question": "Ilmu yang mempelajari cara memenuhi kebutuhan yang tak terbatas dengan sumber daya terbatas adalah ...",
+      "options": [
+        "Sosiologi",
+        "Ekonomi",
+        "Geografi",
+        "Antropologi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ekonomi mempelajari pilihan atas sumber daya yang terbatas.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "eko02",
+      "question": "Pihak yang menghasilkan barang dan jasa dalam kegiatan ekonomi disebut ...",
+      "options": [
+        "Konsumen",
+        "Produsen",
+        "Investor",
+        "Pemerintah"
+      ],
+      "correctIndex": 1,
+      "explanation": "Produsen menghasilkan barang dan jasa.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "eko03",
+      "question": "Tiga kegiatan pokok ekonomi adalah produksi, konsumsi, dan ...",
+      "options": [
+        "Distribusi",
+        "Investasi",
+        "Inflasi",
+        "Ekspor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kegiatan ekonomi pokok: produksi, distribusi, dan konsumsi.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "eko04",
+      "question": "Menurut hukum permintaan, jika harga naik maka jumlah permintaan ...",
+      "options": [
+        "Naik",
+        "Turun",
+        "Tetap",
+        "Tidak tentu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jika harga naik, permintaan biasanya turun.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "eko05",
+      "question": "Kenaikan harga barang secara umum dan terus-menerus disebut ...",
+      "options": [
+        "Deflasi",
+        "Inflasi",
+        "Devaluasi",
+        "Resesi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Inflasi adalah kenaikan harga umum yang terus-menerus.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "eko06",
+      "question": "Uang yang berfungsi sebagai alat tukar memiliki fungsi ...",
+      "options": [
+        "Alat pembayaran",
+        "Penyimpan nilai",
+        "Satuan hitung",
+        "Pengukur harga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fungsi uang sebagai alat tukar disebut alat pembayaran.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "eko07",
+      "question": "PDB adalah singkatan dari ...",
+      "options": [
+        "Pendapatan Domestik Bruto",
+        "Produk Domestik Bruto",
+        "Pajak Daerah Bersih",
+        "Penawaran Domestik Biasa"
+      ],
+      "correctIndex": 1,
+      "explanation": "PDB adalah Produk Domestik Bruto.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "eko08",
+      "question": "Jika permintaan naik sedangkan penawaran tetap, harga cenderung ...",
+      "options": [
+        "Turun",
+        "Naik",
+        "Tetap",
+        "Hilang"
+      ],
+      "correctIndex": 1,
+      "explanation": "Permintaan yang naik dengan penawaran tetap mendorong harga naik.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "eko09",
+      "question": "Lembaga yang mengatur peredaran uang dan kebijakan moneter di Indonesia adalah ...",
+      "options": [
+        "Bank Mandiri",
+        "Bank Indonesia",
+        "Kementerian Keuangan",
+        "BPS"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bank Indonesia adalah bank sentral yang mengatur kebijakan moneter.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "eko10",
+      "question": "Biaya peluang (opportunity cost) adalah ...",
+      "options": [
+        "Biaya produksi yang dikeluarkan",
+        "Nilai pilihan terbaik yang dikorbankan",
+        "Keuntungan bersih",
+        "Pajak penghasilan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Biaya peluang adalah nilai dari pilihan terbaik yang harus dikorbankan.",
+      "difficulty": "Sulit"
+    }
+  ]
+}

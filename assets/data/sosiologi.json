@@ -1,0 +1,137 @@
+{
+  "subjectId": "sosiologi",
+  "subjectName": "Sosiologi",
+  "category": "Sosial",
+  "questions": [
+    {
+      "id": "sos01",
+      "question": "Ilmu yang mempelajari masyarakat dan hubungan sosial disebut ...",
+      "options": [
+        "Sosiologi",
+        "Psikologi",
+        "Antropologi",
+        "Ekonomi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sosiologi mempelajari masyarakat dan hubungan sosial.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "sos02",
+      "question": "Kelompok sosial yang anggotanya memiliki hubungan dekat dan akrab disebut ...",
+      "options": [
+        "Primer",
+        "Sekunder",
+        "Formal",
+        "Rujukan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kelompok primer memiliki hubungan yang dekat dan akrab.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "sos03",
+      "question": "Proses belajar nilai dan norma masyarakat sejak kecil disebut ...",
+      "options": [
+        "Sosialisasi",
+        "Stratifikasi",
+        "Mobilitas",
+        "Konflik"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sosialisasi adalah proses belajar norma dan nilai masyarakat.",
+      "difficulty": "Mudah"
+    },
+    {
+      "id": "sos04",
+      "question": "Pelapisan masyarakat berdasarkan kekayaan, kekuasaan, dan status disebut ...",
+      "options": [
+        "Mobilitas",
+        "Stratifikasi sosial",
+        "Integrasi",
+        "Akulturasi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stratifikasi sosial adalah pelapisan masyarakat.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "sos05",
+      "question": "Perubahan sosial yang berlangsung cepat dan mendasar disebut ...",
+      "options": [
+        "Evolusi",
+        "Revolusi",
+        "Difusi",
+        "Asimilasi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Revolusi adalah perubahan sosial yang cepat dan mendasar.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "sos06",
+      "question": "Pembauran dua kebudayaan sehingga membentuk kebudayaan baru disebut ...",
+      "options": [
+        "Akulturasi",
+        "Asimilasi",
+        "Disintegrasi",
+        "Segregasi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Asimilasi adalah pembauran yang membentuk kebudayaan baru.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "sos07",
+      "question": "Norma yang tidak tertulis dan ditaati karena kebiasaan adalah ...",
+      "options": [
+        "Hukum",
+        "Adat",
+        "Peraturan",
+        "Undang-undang"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adat adalah norma tidak tertulis yang ditaati karena kebiasaan.",
+      "difficulty": "Sedang"
+    },
+    {
+      "id": "sos08",
+      "question": "Tokoh sosiologi yang memperkenalkan istilah solidaritas mekanik dan organik adalah ...",
+      "options": [
+        "Max Weber",
+        "Emile Durkheim",
+        "Karl Marx",
+        "Auguste Comte"
+      ],
+      "correctIndex": 1,
+      "explanation": "Emile Durkheim memperkenalkan solidaritas mekanik dan organik.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "sos09",
+      "question": "Menurut Max Weber, tindakan dengan pertimbangan untung-rugi disebut ...",
+      "options": [
+        "Tindakan tradisional",
+        "Tindakan rasional instrumental",
+        "Tindakan afektif",
+        "Tindakan religius"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tindakan rasional instrumental didasari pertimbangan untung-rugi.",
+      "difficulty": "Sulit"
+    },
+    {
+      "id": "sos10",
+      "question": "Lembaga yang paling dasar dan menjadi tempat sosialisasi pertama adalah ...",
+      "options": [
+        "Sekolah",
+        "Keluarga",
+        "Negara",
+        "Pasar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Keluarga adalah lembaga sosialisasi pertama.",
+      "difficulty": "Sulit"
+    }
+  ]
+}
